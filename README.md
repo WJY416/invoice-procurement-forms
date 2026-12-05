@@ -10,7 +10,7 @@
 ### 方式一：git clone（推荐，能 `git pull` 更新）
 
 ```powershell
-git clone https://github.com/<你的用户名>/invoice-procurement-forms.git "$HOME\.dsh\skills\invoice-procurement-forms"
+git clone https://github.com/WJY416/invoice-procurement-forms.git "$HOME\.dsh\skills\invoice-procurement-forms"
 ```
 
 把目标目录换成你那个 Agent 的技能目录（见下表），**目录名保持 `invoice-procurement-forms`**，和 `SKILL.md` 里的 `name` 一致。
@@ -20,7 +20,7 @@ git clone https://github.com/<你的用户名>/invoice-procurement-forms.git "$H
 点仓库页面的 **Code → Download ZIP**，或直接访问：
 
 ```
-https://github.com/<你的用户名>/invoice-procurement-forms/archive/refs/heads/main.zip
+https://github.com/WJY416/invoice-procurement-forms/archive/refs/heads/main.zip
 ```
 
 解压后把文件夹**改名为 `invoice-procurement-forms`**（ZIP 里默认是 `invoice-procurement-forms-main`），再整个放进技能目录。
