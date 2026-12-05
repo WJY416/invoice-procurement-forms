@@ -1,0 +1,18 @@
+# 本机配置：包含个人目录路径，不要提交
+skill_config.json
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 生成的成品 / 发票原文 / 渲染结果
+*.docx
+*.pdf
+*.png
+!examples/**/*.png
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

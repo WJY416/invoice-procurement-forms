@@ -1,0 +1,11 @@
+{
+  "templates": {
+    "churuku": "C:\\Users\\you\\OneDrive\\桌面\\研究院\\采购文件\\出入库和风险采购说明书\\出入库1.docx",
+    "risk": "C:\\Users\\you\\OneDrive\\桌面\\研究院\\采购文件\\采购风险说明书\\1万以内：大连大学采购风险说明书.docx"
+  },
+  "python": "C:\\Python312\\python.exe",
+  "render": {
+    "node": "C:\\Program Files\\nodejs\\node.exe",
+    "cli": "C:\\dsh\\node_modules\\@deepseek-ai\\libreoffice-kit\\lib\\cli.js"
+  }
+}
